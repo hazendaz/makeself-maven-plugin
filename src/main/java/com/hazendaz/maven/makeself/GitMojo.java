@@ -44,6 +44,12 @@ public class GitMojo extends AbstractGitMojo {
     @Parameter(defaultValue = "false", property = "makeself.skip")
     private boolean skip;
 
+    /**
+     * Instantiates a new git mojo.
+     */
+    public GitMojo() {
+    }
+
     @Override
     public void execute() throws MojoExecutionException, MojoFailureException {
         // Ensure gitPath is never null

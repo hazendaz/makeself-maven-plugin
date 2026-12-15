@@ -44,6 +44,12 @@ class GitMojoTest {
     private Log log;
 
     /**
+     * Instantiates a new git mojo test.
+     */
+    GitMojoTest() {
+    }
+
+    /**
      * Sets a private field on the given object via reflection, walking up the class hierarchy as needed.
      *
      * @param obj

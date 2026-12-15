@@ -545,6 +545,12 @@ public class MakeselfMojo extends AbstractGitMojo {
     /** The makeself. */
     private Path makeself;
 
+    /**
+     * Instantiates a new makeself mojo.
+     */
+    public MakeselfMojo() {
+    }
+
     @Override
     public void execute() throws MojoExecutionException, MojoFailureException {
         // Ensure gitPath is never null
@@ -670,6 +676,19 @@ public class MakeselfMojo extends AbstractGitMojo {
         }
     }
 
+    /**
+     * Execute.
+     *
+     * @param target
+     *            the target
+     * @param attach
+     *            the attach
+     *
+     * @throws IOException
+     *             the io exception
+     * @throws InterruptedException
+     *             the interrupted exception
+     */
     private void execute(final List<String> target, final boolean attach) throws IOException, InterruptedException {
 
         // Log execution target
@@ -785,6 +804,12 @@ public class MakeselfMojo extends AbstractGitMojo {
         }
     }
 
+    /**
+     * Sets the file permissions.
+     *
+     * @param file
+     *            the file
+     */
     private void setFilePermissions(final File file) {
         if (!file.setExecutable(true, true)) {
             this.getLog().error(String.join(" ", "Unable to set executable:", file.getName()));
@@ -793,6 +818,12 @@ public class MakeselfMojo extends AbstractGitMojo {
         }
     }
 
+    /**
+     * Sets the posix file permissions.
+     *
+     * @param path
+     *            the path
+     */
     private void setPosixFilePermissions(final Path path) {
         final Set<PosixFilePermission> permissions = PosixFilePermissions.fromString(MakeselfMojo.PERMISSIONS);
 
@@ -1147,6 +1178,14 @@ public class MakeselfMojo extends AbstractGitMojo {
         return args;
     }
 
+    /**
+     * Is true.
+     *
+     * @param value
+     *            the value
+     *
+     * @return true, if successful
+     */
     private boolean isTrue(final Boolean value) {
         if (value != null) {
             return value.booleanValue();

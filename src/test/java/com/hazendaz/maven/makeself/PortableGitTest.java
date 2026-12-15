@@ -28,6 +28,12 @@ import org.junit.jupiter.api.Test;
 public class PortableGitTest {
 
     /**
+     * Instantiates a new portable git test.
+     */
+    public PortableGitTest() {
+    }
+
+    /**
      * Process git test.
      *
      * @throws MojoFailureException

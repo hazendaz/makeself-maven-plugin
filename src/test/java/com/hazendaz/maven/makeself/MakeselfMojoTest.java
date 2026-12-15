@@ -59,6 +59,12 @@ class MakeselfMojoTest {
     private RepositorySystemSession repoSession;
 
     /**
+     * Instantiates a new makeself mojo test.
+     */
+    MakeselfMojoTest() {
+    }
+
+    /**
      * Sets a private field on the given object via reflection, walking up the class hierarchy as needed.
      *
      * @param obj

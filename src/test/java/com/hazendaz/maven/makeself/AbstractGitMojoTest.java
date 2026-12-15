@@ -66,6 +66,12 @@ class AbstractGitMojoTest {
     private RepositorySystem repositorySystem;
 
     /**
+     * Instantiates a new abstract git mojo test.
+     */
+    AbstractGitMojoTest() {
+    }
+
+    /**
      * Sets a private field on the given object via reflection, walking up the class hierarchy as needed.
      *
      * @param obj
@@ -87,6 +93,8 @@ class AbstractGitMojoTest {
     /**
      * Gets a field value from the given object via reflection, walking up the class hierarchy as needed.
      *
+     * @param <T>
+     *            the t
      * @param obj
      *            the object
      * @param fieldName

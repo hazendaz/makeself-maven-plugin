@@ -22,6 +22,12 @@ package com.hazendaz.maven.makeself;
  */
 public class ProcessUtils {
 
+    /**
+     * Instantiates a new process utils.
+     */
+    public ProcessUtils() {
+    }
+
     // TODO Future usage to cleanup build setup
 
 }

@@ -39,6 +39,12 @@ class HelpMojoTest {
     private Log log;
 
     /**
+     * Instantiates a new help mojo test.
+     */
+    HelpMojoTest() {
+    }
+
+    /**
      * Sets a private field on the given object via reflection.
      *
      * @param obj

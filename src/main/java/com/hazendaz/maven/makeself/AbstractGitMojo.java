@@ -93,6 +93,12 @@ public abstract class AbstractGitMojo extends AbstractMojo {
     protected PortableGit portableGit;
 
     /**
+     * Instantiates a new abstract git mojo.
+     */
+    public AbstractGitMojo() {
+    }
+
+    /**
      * Check Git Setup.
      *
      * @throws MojoFailureException

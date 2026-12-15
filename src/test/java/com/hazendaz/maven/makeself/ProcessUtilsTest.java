@@ -26,6 +26,12 @@ import org.junit.jupiter.api.Test;
 class ProcessUtilsTest {
 
     /**
+     * Instantiates a new process utils test.
+     */
+    ProcessUtilsTest() {
+    }
+
+    /**
      * Test instantiation.
      */
     @Test
